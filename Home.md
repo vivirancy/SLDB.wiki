@@ -1,5 +1,5 @@
 ## Documentation
-[Documentation (Lastest Version)](http://sldb.readthedocs.io/en/latest/)
+[Documentation (Under Development)](http://sldb.readthedocs.io/en/development/)
 
 ## Contribute
 SLDB is an open source project built under the MIT license, and anyone is welcome to contribute. Before you submit a pull request, be sure to read the contributor guide. All contributions are expected to conform with standard SLDB code style, documentation, and testing. 
